@@ -1,0 +1,13 @@
+{
+  "name": "massivewins-website",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "start": "node server/index.js",
+    "dev": "node --watch server/index.js",
+    "serve:ps1": "powershell -ExecutionPolicy Bypass -File server/serve.ps1 -Port 3001",
+    "server:install": "cd server && npm install",
+    "test:api": "node server/test-send.js",
+    "accounts:list": "node -e \"console.log(JSON.stringify(require('./server/data/accounts.json'), null, 2))\""
+  }
+}
